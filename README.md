@@ -96,7 +96,7 @@ Pig and Hive query scripts are included in the pig/ and hive/ directories.
 
 ### Team Members
 
-1. Name: __________ | Roll Number: __________
-2. Name: __________ | Roll Number: __________
-3. Name: __________ | Roll Number: __________
-4. Name: __________ | Roll Number: __________
+1. Name: Gunjan Dhakate | Roll Number: 202301070039
+2. Name: Abhishek Dani | Roll Number: 202301070029
+3. Name: Parshva Dongare | Roll Number: 202301070033
+4. Name: Sakshi Bhagat | Roll Number: 202301070049
